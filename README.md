@@ -1,4 +1,10 @@
-## Hi there 👋
+## Sobre mí 👋
+
+**Ingeniero Civil en Computación | Universidad de Chile**
+
+Me interesa desarrollar soluciones tecnológicas que generen un impacto real, especialmente mediante el uso de datos, inteligencia artificial y desarrollo de software.
+
+Me motiva trabajar en proyectos interdisciplinarios, explorar nuevas tecnologías y transformar problemas complejos en soluciones prácticas.
 
 ### 💻 Lenguajes de programación
 
