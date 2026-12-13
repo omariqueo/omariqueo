@@ -20,7 +20,7 @@ Desarrollo de un sistema basado en videos para analizar patrones de movimiento e
 
 🔗 **[Ver repositorio en GitHub](https://github.com/omariqueo/preterm-infant-pose-analysis)**
 
-*Proyecto desarrollado como trabajo de título de Ingeniería Civil en Computación en la Universidad de Chile. Por razones de confidencialidad, los videos y datos clínicos no están incluidos en el repositorio.*
+*Proyecto desarrollado como trabajo de título de Ingeniería Civil en Computación en la Universidad de Chile.*
 
 ### 💻 Lenguajes de programación
 
