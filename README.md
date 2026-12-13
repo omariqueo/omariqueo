@@ -18,7 +18,7 @@ Desarrollo de un sistema basado en videos para analizar patrones de movimiento e
 - Desarrollo y evaluación de modelos de Machine Learning utilizando regresión logística y SVM.
 - Evaluación mediante validación cruzada agrupada por paciente para evitar filtraciones de información entre conjuntos de entrenamiento y prueba.
 
-🔗 **[Ver repositorio en GitHub]([(https://github.com/omariqueo/preterm-infant-pose-analysis?utm_source=chatgpt.com)])**
+🔗 **[Ver repositorio en GitHub](https://github.com/omariqueo/preterm-infant-pose-analysis)**
 
 *Proyecto desarrollado como trabajo de título de Ingeniería Civil en Computación en la Universidad de Chile. Por razones de confidencialidad, los videos y datos clínicos no están incluidos en el repositorio.*
 
