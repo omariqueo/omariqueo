@@ -6,6 +6,22 @@ Me interesa desarrollar soluciones tecnológicas que generen un impacto real, es
 
 Me motiva trabajar en proyectos interdisciplinarios, explorar nuevas tecnologías y transformar problemas complejos en soluciones prácticas.
 
+## 🚀 Proyectos destacados
+
+### 🧠 Análisis de postura en recién nacidos prematuros
+**Python · MediaPipe · OpenCV · Scikit-learn**
+
+Desarrollo de un sistema basado en videos para analizar patrones de movimiento espontáneo en recién nacidos prematuros y clasificar movimientos normales y anormales, como apoyo al pronóstico de trastornos del neurodesarrollo.
+
+- Implementación de estimación de pose mediante MediaPipe para extraer información de movimiento a partir de videos.
+- Diseño de descriptores cinemáticos para caracterizar la actividad y postura corporal.
+- Desarrollo y evaluación de modelos de Machine Learning utilizando regresión logística y SVM.
+- Evaluación mediante validación cruzada agrupada por paciente para evitar filtraciones de información entre conjuntos de entrenamiento y prueba.
+
+🔗 **[Ver repositorio en GitHub]((https://github.com/omariqueo/preterm-infant-pose-analysis?utm_source=chatgpt.com))**
+
+*Proyecto desarrollado como trabajo de título de Ingeniería Civil en Computación en la Universidad de Chile. Por razones de confidencialidad, los videos y datos clínicos no están incluidos en el repositorio.*
+
 ### 💻 Lenguajes de programación
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
